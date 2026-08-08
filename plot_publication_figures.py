@@ -573,7 +573,7 @@ def plot_figure5(root: Path, output_dir: Path) -> list[str]:
         line.set_linewidth(1.2)
     ax_d.set_xticks([1, 2], ["period mean", "period maximum"])
     ax_d.set_ylabel("Total BMS-reported current (A)")
-    ax_d.set_title("Periodic-macrocycle electrical demand", loc="left", fontweight="bold")
+    ax_d.set_title("Periodic-macrocycle BMS-reported current", loc="left", fontweight="bold")
     ax_d.grid(axis="y", color=COLORS["grid"], lw=0.45)
     ax_d.text(
         0.98,
