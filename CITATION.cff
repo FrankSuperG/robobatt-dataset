@@ -21,11 +21,9 @@ references:
   - type: dataset
     title: "RoboBATT: Multirate Robot Battery and Actuator Telemetry Traces"
     authors:
-      - family-names: Liu
-        given-names: Hongxing
       - family-names: Guo
         given-names: Feng
-      - family-names: Xiao
-        given-names: Shide
+      - family-names: Liu
+        given-names: Hongxing
     doi: "10.5281/zenodo.21853137"
     year: 2026

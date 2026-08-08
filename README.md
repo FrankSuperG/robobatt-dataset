@@ -15,6 +15,20 @@ from Zenodo and extract it before running the public reproduction command.
 
 Dataset record: [Zenodo DOI 10.5281/zenodo.21853137](https://doi.org/10.5281/zenodo.21853137)
 
+## Signal semantics
+
+The deposited 10 Hz battery tables are a compact controller-side release and
+alignment grid selected to reduce repeated rows. They contain host-carried BMS
+reports, not verified 10 Hz battery measurements: the logs provide no BMS
+response counter, update flag or independent response timestamp. Repeated rows
+may therefore represent an unchanged report, controller repetition or caching.
+The effective numerical update interval of the current field is substantially
+longer than 0.1 s in these records.
+
+The RBDC-A20 and RBDC-MC10 files are illustrative low-bandwidth BMS-current
+replay profiles. They are not standardized battery duty cycles, and physical
+battery-cycler import and command tracking were not validated.
+
 ## Repository contents
 
 - `reproduce_public_artifacts.py`: validates the full release and regenerates
@@ -67,6 +81,6 @@ without the original JSON text logs.
 ## Citation
 
 Use `CITATION.cff` to cite this software. When using the telemetry records,
-also cite the RoboBATT dataset: Liu, H., Guo, F. & Xiao, S. *RoboBATT:
-Multirate Robot Battery and Actuator Telemetry Traces*. Zenodo (2026).
+also cite the RoboBATT dataset: Guo, F. & Liu, H. *RoboBATT: Multirate Robot
+Battery and Actuator Telemetry Traces*. Version v1.0.0. Zenodo (2026).
 https://doi.org/10.5281/zenodo.21853137
