@@ -1,6 +1,14 @@
-# RoboBATT
+<p align="center">
+  <img src="assets/robobatt-logo.png" width="220" alt="RoboBATT logo showing dual battery-pack, robot and actuator telemetry" />
+</p>
 
-[![RoboBATT dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21853137.svg)](https://doi.org/10.5281/zenodo.21853137)
+<h1 align="center">RoboBATT</h1>
+
+<p align="center"><strong>Robot Battery and Actuator Telemetry Traces</strong></p>
+
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.21853137"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.21853137.svg" alt="RoboBATT dataset DOI" /></a>
+</p>
 
 Author: **Feng Guo**  
 Contact: `feng.guo@vito.be`  
